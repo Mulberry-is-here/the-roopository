@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://p6l3ilsuify7"
+path="res://.godot/imported/Stage Clear - Roo's Stupid Adventure.mp3-573ad62d76ac6d576e8f7b486c66bce7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Roo's Stupid Adventure - Tunes/Stage Clear - Roo's Stupid Adventure.mp3"
+dest_files=["res://.godot/imported/Stage Clear - Roo's Stupid Adventure.mp3-573ad62d76ac6d576e8f7b486c66bce7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

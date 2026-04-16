@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ja1vn11avqve"
+path="res://.godot/imported/Get A Move On! (Hurry Up) - Roo's Stupid Adventure.mp3-02abc5ba0eb39c5a07fed48cec6dfc2d.mp3str"
+
+[deps]
+
+source_file="res://Assets/Roo's Stupid Adventure - Tunes/Get A Move On! (Hurry Up) - Roo's Stupid Adventure.mp3"
+dest_files=["res://.godot/imported/Get A Move On! (Hurry Up) - Roo's Stupid Adventure.mp3-02abc5ba0eb39c5a07fed48cec6dfc2d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

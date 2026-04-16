@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b3l78251qaavb"
+path="res://.godot/imported/1 fella.mp3-6df32a37e2984860ffcb8d5714ef82af.mp3str"
+
+[deps]
+
+source_file="res://Assets/Roo's Stupid Adventure - Tunes/1 fella.mp3"
+dest_files=["res://.godot/imported/1 fella.mp3-6df32a37e2984860ffcb8d5714ef82af.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

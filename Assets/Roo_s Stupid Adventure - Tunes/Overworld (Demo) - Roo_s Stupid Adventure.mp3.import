@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c0oshbt3ctqsa"
+path="res://.godot/imported/Overworld (Demo) - Roo's Stupid Adventure.mp3-44bd0934a8c8f2efb5f6d58414f007b8.mp3str"
+
+[deps]
+
+source_file="res://Assets/Roo's Stupid Adventure - Tunes/Overworld (Demo) - Roo's Stupid Adventure.mp3"
+dest_files=["res://.godot/imported/Overworld (Demo) - Roo's Stupid Adventure.mp3-44bd0934a8c8f2efb5f6d58414f007b8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b24yovpxeuxnx"
+path="res://.godot/imported/Athletic Loop.mp3-332454e1b160201202d650d988dd4041.mp3str"
+
+[deps]
+
+source_file="res://Assets/Roo's Stupid Adventure - Tunes/Athletic Loop.mp3"
+dest_files=["res://.godot/imported/Athletic Loop.mp3-332454e1b160201202d650d988dd4041.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
